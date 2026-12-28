@@ -1,0 +1,23 @@
+<svg width="700" height="32" viewBox="0 0 700 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="s-line" x1="0" y1="0" x2="700" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes tw { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+      .s1 { animation: tw 2.8s ease-in-out infinite 0.4s; }
+      .s2 { animation: tw 3.5s ease-in-out infinite; }
+    </style>
+  </defs>
+  <line x1="20" y1="16" x2="306" y2="16" stroke="url(#s-line)" stroke-width="1"/>
+  <line x1="394" y1="16" x2="680" y2="16" stroke="url(#s-line)" stroke-width="1"/>
+  <circle class="s1" cx="165" cy="22" r="1.1" fill="#38bdf8"/>
+  <circle class="s2" cx="252" cy="10" r="1.2" fill="#fbbf24"/>
+  <circle class="s2" cx="448" cy="22" r="1.2" fill="#fbbf24"/>
+  <circle class="s1" cx="535" cy="10" r="1.1" fill="#a5b4fc"/>
+  <text x="350" y="20" font-family="'Cascadia Code', ui-monospace, monospace" font-size="12.5" font-weight="500" fill="#e0e7ff" text-anchor="middle">✦  Stats  ✦</text>
+</svg>

@@ -1,64 +1,54 @@
 <div align="center">
 
-  <img src="stars.svg?v=6" alt="Edson Satake" />
+  <img src="stars.svg?v=7" alt="Edson Satake" width="560" />
 
   <br/>
+
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&pause=1000&color=A5B4FC&center=true&vCenter=true&width=460&lines=Computer+Engineering+%C2%B7+Sorocaba%2C+SP;Back-End+Dev+%C2%B7+C%23+(.NET);QA+%26+E2E+Automation+%C2%B7+Playwright+%26+SquishQt)](https://git.io/typing-svg)
+
   <br/>
 
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1000&color=A5B4FC&center=true&vCenter=true&width=560&lines=Engenharia+da+Computa%C3%A7%C3%A3o;Desenvolvimento+Full-Stack+%26+Back-End;Automa%C3%A7%C3%A3o+de+Testes+E2E+%26+Embarcados;Co-criador+do+Projeto+%C3%81gora+(CNPq))](https://git.io/typing-svg)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-111621?style=flat-square&logo=linkedin&logoColor=818cf8)](https://www.linkedin.com/in/edson-satake-6142a8281)
+  [![Email](https://img.shields.io/badge/edsonsatake510@gmail.com-111621?style=flat-square&logo=gmail&logoColor=a5b4fc)](mailto:edsonsatake510@gmail.com)
 
 </div>
 
----
+<p align="center">
+  <img src="assets/divider-stars.svg" alt="" width="680" />
+</p>
 
-<img src="assets/h-sobre.svg" alt="Sobre mim" />
+<p align="center">
+  Computer Engineering undergrad focused on C# (.NET) back-end development and E2E test automation.<br/>
+  Co-creator of <a href="https://github.com/Saatake/nexora-app">Ágora</a>, an academic platform selected in a public call under the PIEMP program (CNPq-funded).
+</p>
 
-- Estudante de Engenharia da Computação (6º semestre) em Sorocaba, SP
-- Desenvolvimento de APIs em C# (.NET) e Python, além de interfaces em React, TypeScript e Microfrontends
-- Automação de testes E2E com Playwright e SquishQt em bancada de hardware
-- Co-criador do Projeto Ágora, plataforma acadêmica aprovada e financiada pelo CNPq
-- Experiência prévia com sistemas embarcados e eletrônica industrial
+<p align="center">
+  <img src="assets/terminal-neofetch.svg" alt="saatake fastfetch" width="64%" />
+  &nbsp;
+  <img src="assets/astronaut-cat.gif" alt="Astronaut black cat coding" width="28%" />
+</p>
 
----
+<p align="center">
+  <img src="assets/header-projects.svg" alt="Projects" width="680" />
+</p>
 
-<img src="assets/h-contato.svg" alt="entre em contato" />
+<p align="center">
+  <a href="https://github.com/Saatake/nexora-app"><img src="assets/proj-agora.svg" alt="Ágora" width="31%" /></a>
+  &nbsp;
+  <a href="https://github.com/Saatake/PsnClient"><img src="assets/proj-psn.svg" alt="PsnClient" width="31%" /></a>
+  &nbsp;
+  <a href="https://github.com/Saatake/bravery"><img src="assets/proj-bravery.svg" alt="Bravery" width="31%" /></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/edson-satake-6142a8281)
-[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:edsonsatake510@gmail.com)
+<p align="center">
+  <img src="assets/header-stats.svg" alt="Stats" width="680" />
+</p>
 
----
+<p align="center">
+  <img width="48%" src="https://github-readme-stats-fast.vercel.app/api?username=Saatake&show_icons=true&include_all_commits=true&count_private=true&bg_color=111621&title_color=a5b4fc&icon_color=fbbf24&text_color=94a3b8&border_color=283040&border_radius=12" alt="GitHub Stats" />
+  <img width="48%" src="https://streak-stats.demolab.com/?user=Saatake&background=111621&ring=818cf8&fire=fbbf24&currStreakLabel=a5b4fc&sideLabels=94a3b8&currStreakNum=e6edf3&sideNums=e6edf3&dates=7d8590&border=283040&border_radius=12" alt="GitHub Streak" />
+</p>
 
-<img src="assets/h-tech.svg" alt="tecnologias e ferramentas" />
-
-![C#](https://img.shields.io/badge/C%23-161b22?style=for-the-badge&logo=csharp&logoColor=239120)
-![.NET](https://img.shields.io/badge/.NET-161b22?style=for-the-badge&logo=dotnet&logoColor=8b5cf6)
-![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB)
-![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React-161b22?style=for-the-badge&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=60a5fa)
-![Docker](https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Playwright](https://img.shields.io/badge/Playwright-161b22?style=for-the-badge&logo=playwright&logoColor=2EAD33)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-161b22?style=for-the-badge&logo=azuredevops&logoColor=38bdf8)
-![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F05032)
-
----
-
-<img src="assets/h-projetos.svg" alt="projetos em destaque" />
-
-[![Projeto Ágora](https://github-readme-stats-fast.vercel.app/api/pin/?username=Saatake&repo=nexora-app&theme=tokyonight&hide_border=true)](https://github.com/Saatake/nexora-app)
-[![iot-pet-feeder-firmware](https://github-readme-stats-fast.vercel.app/api/pin/?username=Saatake&repo=iot-pet-feeder-firmware&theme=tokyonight&hide_border=true)](https://github.com/Saatake/iot-pet-feeder-firmware)
-
----
-
-<img src="assets/h-stats.svg" alt="github stats" />
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Saatake&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Saatake&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Saatake&theme=tokyonight&hide_border=true" />
-</div>
+<p align="center">
+  <img src="assets/footer-stars.svg" alt="" width="680" />
+</p>

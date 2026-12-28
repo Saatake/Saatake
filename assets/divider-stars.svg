@@ -1,0 +1,30 @@
+<svg width="760" height="28" viewBox="0 0 760 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="div-line" x1="0" y1="0" x2="760" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#a5b4fc" stop-opacity="0.7"/>
+      <stop offset="70%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes tw { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .s1 { animation: tw 2.6s ease-in-out infinite; }
+      .s2 { animation: tw 3.4s ease-in-out infinite 0.9s; }
+    </style>
+  </defs>
+  <line x1="20" y1="14" x2="342" y2="14" stroke="url(#div-line)" stroke-width="1"/>
+  <line x1="418" y1="14" x2="740" y2="14" stroke="url(#div-line)" stroke-width="1"/>
+  <!-- Little constellation cluster in center -->
+  <circle class="s2" cx="356" cy="14" r="1.5" fill="#818cf8"/>
+  <circle class="s1" cx="368" cy="10" r="1.2" fill="#38bdf8"/>
+  <!-- 4-point center star -->
+  <path class="s1" d="M380 5 L382 12 L389 14 L382 16 L380 23 L378 16 L371 14 L378 12 Z" fill="#fbbf24"/>
+  <circle class="s1" cx="392" cy="18" r="1.2" fill="#38bdf8"/>
+  <circle class="s2" cx="404" cy="14" r="1.5" fill="#818cf8"/>
+  <!-- Tiny scattered stars along line -->
+  <circle class="s2" cx="140" cy="8" r="1" fill="#a5b4fc"/>
+  <circle class="s1" cx="230" cy="20" r="1.2" fill="#fbbf24"/>
+  <circle class="s1" cx="530" cy="9" r="1.2" fill="#fbbf24"/>
+  <circle class="s2" cx="620" cy="19" r="1" fill="#a5b4fc"/>
+</svg>
