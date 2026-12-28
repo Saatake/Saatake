@@ -45,7 +45,7 @@
 </p>
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats-fast.vercel.app/api?username=Saatake&show_icons=true&include_all_commits=true&count_private=true&bg_color=111621&title_color=a5b4fc&icon_color=fbbf24&text_color=94a3b8&border_color=283040&border_radius=12" alt="GitHub Stats" />
+  <img width="48%" src="https://github-readme-stats-fast.vercel.app/api?username=Saatake&show_icons=true&count_private=true&bg_color=111621&title_color=a5b4fc&icon_color=fbbf24&text_color=94a3b8&border_color=283040&border_radius=12" alt="GitHub Stats" />
   <img width="48%" src="https://streak-stats.demolab.com/?user=Saatake&background=111621&ring=818cf8&fire=fbbf24&currStreakLabel=a5b4fc&sideLabels=94a3b8&currStreakNum=e6edf3&sideNums=e6edf3&dates=7d8590&border=283040&border_radius=12" alt="GitHub Streak" />
 </p>
 
